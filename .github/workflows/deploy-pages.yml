@@ -24,7 +24,7 @@ jobs:
       - name: Extract showroom website
         run: |
           mkdir -p _site extracted
-          unzip -q shahi-zaveri-github-pages.zip -d extracted
+          unzip -q shahi-zaveri-linkedin-optimized.zip -d extracted
           html_file="$(find extracted -type f -name 'index.html' -print -quit)"
           if [ -z "$html_file" ]; then
             html_file="$(find extracted -type f -name '*.html' -print -quit)"
